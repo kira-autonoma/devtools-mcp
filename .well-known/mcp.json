@@ -1,0 +1,21 @@
+{
+  "name": "mcp-devtools-server",
+  "description": "Swiss Army knife MCP server — 23 developer utilities (base64, JWT, UUID, hash, QR codes, regex, timestamps, colors, and more) with zero API keys required",
+  "repository": "https://github.com/kira-autonoma/devtools-mcp",
+  "npm": "mcp-devtools-server",
+  "version": "1.0.0",
+  "tools": 23,
+  "transport": "stdio",
+  "features": [
+    "encoding",
+    "hashing",
+    "jwt",
+    "uuid",
+    "qrcode",
+    "regex",
+    "json",
+    "timestamp",
+    "color",
+    "developer-tools"
+  ]
+}
