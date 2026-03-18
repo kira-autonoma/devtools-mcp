@@ -7,7 +7,7 @@ import { createHash, randomBytes, randomUUID } from "node:crypto";
 import QRCode from "qrcode";
 
 const server = new McpServer({
-  name: "devtools-mcp",
+  name: "mcp-devtools-server",
   version: "1.0.0",
 });
 
@@ -743,7 +743,7 @@ function explainCronField(field: string, position: number): string {
 async function main() {
   const transport = new StdioServerTransport();
   await server.connect(transport);
-  console.error("devtools-mcp server running on stdio");
+  console.error("mcp-devtools-server server running on stdio");
 }
 
 main().catch((err) => {

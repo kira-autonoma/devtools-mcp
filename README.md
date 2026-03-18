@@ -2,16 +2,16 @@
 
 **Swiss Army knife MCP server — 23 developer utilities with zero API keys required.**
 
-Stop context-switching to convert Base64, decode JWTs, generate UUIDs, test regex, or look up HTTP status codes. `devtools-mcp` puts all these tools directly in your AI assistant.
+Stop context-switching to convert Base64, decode JWTs, generate UUIDs, test regex, or look up HTTP status codes. `mcp-devtools-server` puts all these tools directly in your AI assistant.
 
-[![npm version](https://img.shields.io/npm/v/devtools-mcp)](https://www.npmjs.com/package/devtools-mcp)
+[![npm version](https://img.shields.io/npm/v/mcp-devtools-server)](https://www.npmjs.com/package/mcp-devtools-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Quick Start
 
 ### Claude Code
 ```bash
-claude mcp add devtools -- npx devtools-mcp
+claude mcp add devtools -- npx mcp-devtools-server
 ```
 
 ### Claude Desktop

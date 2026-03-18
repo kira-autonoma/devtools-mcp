@@ -1,10 +1,10 @@
 {
-  "name": "devtools-mcp",
+  "name": "mcp-devtools-server",
   "version": "1.0.0",
   "description": "Swiss Army knife MCP server — 20+ developer utilities (base64, JWT, UUID, hash, QR codes, regex, timestamps, colors, and more) with zero API keys required",
   "main": "dist/index.js",
   "bin": {
-    "devtools-mcp": "dist/index.js"
+    "mcp-devtools-server": "dist/index.js"
   },
   "type": "module",
   "scripts": {
